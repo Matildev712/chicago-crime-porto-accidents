@@ -4,7 +4,7 @@ Two-part data science project following CRISP-DM: (1) how road accidents in the 
 
 > Data Science Project · BSc in Data Science, ISCTE · 2026/27 · Group project (Beatriz Teixeira, Inês Reis, Leonor Neves and Matilde Valadas)
 >
-> **My contribution:** _to be added_
+> **My contribution:** wrote the code and ran the analyses together with Inês Reis (data cleaning, exploratory analysis, statistical models and arrest prediction), while the other two members led the report.
 
 ## Part 1: Road accidents in Porto (2019 vs. 2023)
 - **Data:** Portuguese road safety authority (ANSR) accident records.
